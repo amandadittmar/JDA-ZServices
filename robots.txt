@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jda-zservices.vercel.app/sitemap.xml
